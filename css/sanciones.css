@@ -1,0 +1,70 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 2%;
+}
+h1{
+    text-align: center;
+    color: #ffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 350%;
+    background-color: #4281a4;
+}
+.wrapper7{
+    overflow: auto;
+}
+.logo{
+    float: left;
+    width: 30%;
+}
+.fecha{
+    float: left;
+    width: 70%;
+}
+img{
+    width: 90%
+}
+.fecha{
+    text-align: right;
+    margin-top: 4%;
+}
+table{
+width: 100%;
+}
+p{
+    font-family: 'Open Sans', sans-serif;
+}
+.date{
+    width:  25%;
+    text-align: center;
+}
+th,td{
+    font-family: 'Open Sans', sans-serif;
+    width: 25%;
+    border: 3px solid #005474;
+    height: 40px;
+}
+input{
+    font-family: 'Open Sans', sans-serif;
+    width: 100%;
+}
+select{
+    font-family: 'Open Sans', sans-serif;
+    width: 100%;
+}
+option{
+    font-family: 'Open Sans', sans-serif;
+}
+.button {
+    display: inline-block;
+    padding:1em;
+    background-color: #005474;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    margin-left:88%;
+    margin-top: 3%;
+}

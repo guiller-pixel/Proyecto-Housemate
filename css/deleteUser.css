@@ -1,0 +1,43 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+.button {
+    display: inline-block;
+    padding:1em;
+    background-color: #005474;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    margin:1%;
+    margin-top: 8%;
+}
+.wrapper5{
+    overflow: auto;
+}
+.confirmar{
+    float: left;
+    width: 50%;
+    text-align: center;
+    margin-top: 6%;
+}
+.cancelar{
+    float: left;
+    width: 50%;
+    text-align: center;
+    margin-top: 6%;
+}
+h1{
+    text-align: center;
+    color: 005474;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 350%;
+}
+img{
+    width: 50%;
+    margin-left: 25%;
+}

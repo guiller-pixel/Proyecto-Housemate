@@ -1,0 +1,84 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+.title1{
+    text-align: center;
+    color: 005474;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 350%;
+}
+img{
+    border-radius: 1cm;
+    width: 10%;
+    margin-left: 45%;
+}
+p{
+    text-align: center;
+    color:slategrey;
+    font-family: 'Open Sans', sans-serif;
+}
+a{
+    text-decoration: none;
+     color:slategrey;
+ 
+}
+.sec4-input{
+    background-color: transparent;
+    border-color: #005474;
+    width: 50%;
+    resize: none;
+    height: 7%;
+    font-size: 120%;
+    color: #005474;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 5%;
+}
+.wrapper4{
+    overflow: auto;
+}
+.texto{
+    float: left;
+    width: 30%;
+    text-align: right;
+}
+.name{
+    margin-top: 15%;
+}
+.number{
+    margin-top: 17%;
+}
+.house{
+    margin-top: 17%;
+}
+
+.cuadros{
+    float: left;
+    width: 70%;
+    text-align: left;
+}
+.button {
+    display: inline-block;
+    padding:1em;
+    background-color: #005474;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    margin:1%;
+    margin-top: 8%;
+}
+.botones{
+    overflow: auto;
+}
+.vivienda{
+    float: right;
+    width: 25%;    
+}
+.usuario{
+    float: right;
+    width: 25%;
+}

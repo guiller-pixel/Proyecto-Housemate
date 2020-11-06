@@ -1,0 +1,56 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+.mama{
+    background-color: #ffff;
+}
+.title1{
+    text-align: center;
+    color: 005474;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 350%;
+}
+.wrapper3{
+    overflow: auto;
+}
+.imagen{
+    float: left;
+    width: 70%;
+}
+.login{
+    width: 80%;
+    }
+}
+.registro{
+    float: left;
+    width: 30%;
+}
+.sec4-input{
+    background-color: transparent;
+    border-color: #005474;
+    width: 27%;
+    resize: none;
+    height: 7%;
+    font-size: 120%;
+    color: #005474;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 5%
+}
+.button {
+    display: inline-block;
+    padding:1em;
+    background-color: #005474;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+}
+.olvido{
+    text-decoration: none;
+    font-family: 'Open Sans', sans-serif;
+    color: lightslategrey;
+}

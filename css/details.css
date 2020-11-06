@@ -1,0 +1,56 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+h1{
+    text-align: center;
+    color: 005474;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 350%;
+}
+.wrapper6{
+    overflow: auto;
+}
+.datos{
+    float: left;
+    width: 50%;
+}
+.sec4-input{
+    background-color: transparent;
+    border-color: #005474;
+    width: 100%;
+    resize: none;
+    height: 7%;
+    font-size: 120%;
+    color: #005474;
+    font-family: 'Open Sans', sans-serif
+}
+
+.sec5-input{
+    background-color: transparent;
+    border-color: #005474;
+    width: 100%;
+    resize: none;
+    height: 45%;
+    font-size: 120%;
+    color: #005474;
+    font-family: 'Open Sans', sans-serif;
+}
+input{
+   font-family: 'Open Sans', sans-serif; 
+}
+p{
+    font-family: 'Open Sans', sans-serif;
+}
+.imagenes{
+    float: left;
+    width: 50%;
+}
+img{
+    width: 75%;
+    margin-left: 20%;
+    margin-bottom: 2%;
+}

@@ -1,0 +1,95 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.papa{
+    background-color: #ffff;
+    background-size: cover;
+}
+.wrapper1{
+    overflow: auto;
+     height: 30%;
+}
+
+.logo{
+    float: left;
+    width: 50%
+}
+img{
+    width: 55%;
+    display: flex;
+}
+.login{
+    float: left;
+    width: 50%;
+    text-align: right;
+    padding: 3%;
+    
+}
+.button {
+    display: inline-block;
+    padding: 1em;
+    background-color: #005474;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+}
+.wrapper2{
+    overflow: auto;
+}
+.titulo{
+    float: left;
+    width: 50%;
+}
+h1{
+   text-align: left;
+    font-family: 'Open Sans', sans-serif;
+    color: #005474;
+    margin-left: 5%;
+    font-size: 215%;
+}
+.mision{
+    font-family: 'Open Sans', sans-serif;
+    color: #4281a4;
+    text-align: justify;
+    margin-left: 2%;
+    font-size: 100%
+}
+.ilustracion{
+    float: left;
+    width: 50%;
+}
+.img3{
+    text-align: left;
+    width: 65%;
+    margin-left: 2%;
+}
+
+table{
+width: 100%;    
+}
+
+th,td{
+    font-family: 'Open Sans', sans-serif;
+    width: 25%;
+    border: 3px solid #005474;
+    height: 40px;
+    text-align: center;
+}
+th{
+    color: #ffff;
+    background-color: #005474;
+}
+
+td{
+    background-color: #4281a4;
+    color: #ffff;
+}
+.title2{
+    text-align: center;
+}

@@ -1,0 +1,61 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 2%;
+}
+.title{
+    text-align: center;
+    color: #ffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 350%;
+    background-color: #4281a4;
+}
+.wrapper8{
+    overflow: auto;
+}
+.logo{
+    float: left;
+    width: 50%;
+}
+.ZyC{
+    float: left;
+    width: 50%;
+    text-align: center;
+    font-size: 80%;
+    margin-top: 2%;
+}
+img{
+    width: 50%
+}
+table{
+width: 100%;
+}
+th,td{
+    font-family: 'Open Sans', sans-serif;
+    width: 25%;
+    border: 3px solid #005474;
+    height: 40px;
+}
+input{
+    font-family: 'Open Sans', sans-serif;
+    width: 100%;
+}
+
+
+.button{
+    margin-left: 85%;
+    display: inline-block;
+    padding:1em;
+    background-color: #005474;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 1%;
+}
+h1{
+color: #005474;
+font-family: 'Open Sans', sans-serif;   
+}
