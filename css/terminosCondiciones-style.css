@@ -1,0 +1,19 @@
+.titulo{
+  text-align: center;
+  padding: 5%;
+	font-family: 'Open Sans', sans-serif;
+}
+button{
+  text-decoration: none;
+  font-size: 20px;
+  color: #ffffff;
+	padding: 20px;
+  background-color: #4281a4;
+	border-radius: 20px;
+	border-width: 0px;
+	font-family: 'Open Sans', sans-serif;
+	margin: 10px;
+  }
+.parrafo {
+	text-align: center;
+}
