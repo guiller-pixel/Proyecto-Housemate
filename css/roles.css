@@ -1,0 +1,27 @@
+.cajas{
+   text-align: center;
+   display:flex;
+   justify-content: space-evenly;
+   padding: 16px;
+}
+.roles{
+    text-align: center;
+    padding: 15%;
+}
+.logo_roles{
+    float: left;
+}
+button{
+    text-decoration: none;
+    font-size: 30px;
+    color: #ffffff;
+    background-color: orange;
+    float: left;
+    
+  }
+  button:hover{
+    color: black;
+    background-color: #ffffff;
+  }
+
+

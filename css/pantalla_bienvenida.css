@@ -1,0 +1,19 @@
+.letras_bienvenidos{
+    text-align: center;
+    padding: 20px;
+}
+.logo{
+  text-align:center ;
+}
+button{
+    text-decoration: none;
+    font-size: 30px;
+    color: #ffffff;
+    background-color: orange;
+    float: center;
+    
+  }
+  button:hover{
+    color: black;
+    background-color: #ffffff;
+  }

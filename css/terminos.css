@@ -1,0 +1,16 @@
+.titulo{
+    text-align: center;
+    padding: 5%;
+}
+button{
+    text-decoration: none;
+    font-size: 30px;
+    color: #ffffff;
+    background-color: orange;
+    float: right;
+    
+  }
+  button:hover{
+    color: black;
+    background-color: #ffffff;
+  }
