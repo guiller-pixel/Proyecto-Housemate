@@ -1,0 +1,32 @@
+div{
+     box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.texto_eliminar_usuario{
+    overflow: auto;
+    text-align: center;
+    color: #005474;
+    font-family: 'Open Sans', sans-serif;
+}
+.button {
+    display: inline-block;
+    padding: 1em;
+    background-color: #e6b89c;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 10%;
+    margin-left: 22%;
+}
+img{
+    width:30%;
+    margin-left: 37%;
+}
+

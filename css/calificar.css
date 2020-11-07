@@ -1,0 +1,40 @@
+.star-rating{
+    text-align: center;
+    font-size:50px ;
+}
+.star-rating a {
+    display: inline-block;
+    color: #95a5a6; /* gris (normal) */
+    
+  }
+  .star-rating:hover a {
+    color: #f39c12; /* amarillo (seleccionado) */
+   
+  }
+    .star-rating:hover a:hover ~ a {
+      color: #95a5a6; /* gris (normal) */
+    
+    }
+.texto_calificar{
+    text-align: center;
+    padding: 5px;
+    font-family: 'Open Sans', sans-serif;
+    color: #005474;
+}
+.cuadro_texto{
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+}
+.button {
+    display: inline-block;
+    padding: 1em;
+    background-color: #e6b89c;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 10%;
+    margin-left: 80%;
+}
