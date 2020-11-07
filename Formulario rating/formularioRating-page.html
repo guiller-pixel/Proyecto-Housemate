@@ -1,0 +1,62 @@
+<html>
+	<head>
+		<link rel="stylesheet" type="text/css" href="formularioRating-page.css">
+		<link href="Hover-master/css/hover.css" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+	</head>
+	<body>
+		<form action="" id="formulario">
+			<div class="titulo">
+				<h1>Rating coordinador</h1>
+			</div>
+			<div class="formulario">
+				<table border="1">
+					<tr>
+						<td><label for="nombreDelCoordinador">Nombre del coordinador</label></td>
+						<td><input class="form" type=text id="nombreDelCoordinador"></td>
+					</tr>
+					<tr>
+						<td><label for="responsabilidad">Del 1 al 10 como considera la responsabilidad de su coordinador</label></td>
+						<td><input class="form" type=number id="responsabilidad"></td>
+					</tr>
+					<tr>
+						<td>Cree usted que su coordinador se siente más que los otros integrantes de la vivienda?</td>
+						<td>
+							<select>
+								<option>Si</option>
+								<option>No</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td>Su coordinador realiza todas las tareas asignadas?</td>
+						<td>
+							<select>
+								<option>Si</option>
+								<option>No</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td><label for="pendiente">Su coordinador está pendiente de que todos hagan sus tareas?</label></td>
+						<td>
+							<input class="form" type="text" id="pendiente">
+						</td>
+					</tr>
+					<tr>
+						<td><label for="calificación">Del 1 al 10 como calificaría a su coordinador en general</label></td>
+						<td><input class="form" type=number id="calificacion"></td>
+					</tr>
+				</table>
+			</div>
+			<div class="footer">
+				<div class="botones">
+					<span class="hvr-grow"><input class="enviar" type="submit" value="Enviar"></span>
+				</div>
+			</div>
+		</form>
+		<div id="error"></div>
+		<script src="formularioRating-page.js"></script>
+	</body>
+</html>

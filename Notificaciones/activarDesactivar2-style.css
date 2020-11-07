@@ -1,0 +1,16 @@
+h1 {
+	text-align: center;
+	margin-top: 15%;
+}
+.boton {
+	text-align: center;
+	margin-top: 10%;
+}
+.continuar {
+	border-width: 0px;
+	padding: 20px;
+	background-color: #E6B89C;
+	border-radius: 30px;
+	color: white;
+	font-size: 20px;
+}

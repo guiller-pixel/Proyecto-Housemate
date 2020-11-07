@@ -1,0 +1,48 @@
+<html>
+	<head>
+		<link rel="stylesheet" type="text/css" href="reportesUsuario-page.css">
+		<link href="Hover-master/css/hover.css" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+	</head>
+	<body>
+		<div class="sup">
+			<div class="izquierda">
+				<img src="">
+				<h2> Reporte Usuario</h2>
+			</div>
+			<div class="derecha">
+				<p>Fecha del reporte: <input class="fecha" type="date"></p>
+			</div>
+		</div>
+			<div class="mid">
+				<table border="1">
+					<tr>
+						<td><label for="usuario">Usuario</label></td>
+						<td><input class="rep" type=text id="usuario"></td>
+					</tr>
+					<tr>
+						<td><label for="categoria">Categoría</label></td>
+						<td><input class="rep" type=text id="categoria"></td>
+					</tr>
+					<tr>
+						<td><label for="responsable">Responsable</label></td>
+						<td><input class="rep" type=text id="responsable"></td>
+					</tr>
+				</table>
+			</div>
+		<div class="coment">
+			<h3>Comentario</h3>
+			<textarea></textarea>
+		</div>
+		<footer class="footer">
+			<div class="izquierda">
+				<span class="hvr-pop"><button class="cancelar">Cancelar</button></span>
+			</div>
+			<div class="derecha">
+				<span class="hvr-pop"><input class="enviar" type="submit" value="Enviar"></span>
+			</div>
+		</footer>
+		<div id="error"></div>
+	</body>
+</html>

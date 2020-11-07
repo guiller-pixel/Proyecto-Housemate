@@ -1,0 +1,109 @@
+h1 {
+	font-family: 'Open Sans', sans-serif;
+	text-align: center;
+}
+.tareas {
+	padding-top: 20px;
+	padding-bottom: 20px;
+	padding-right: 100px;
+	padding-left: 100px;
+	font-size: 30px;
+	margin-right: 30px;
+	margin-left: 50px;
+	color: #4281A4;
+	border-width: 2px;
+	border-color: #005474;
+	font-family: 'Open Sans', sans-serif;
+}
+.compras {
+	padding-top: 20px;
+	padding-bottom: 20px;
+	padding-right: 100px;
+	padding-left: 100px;
+	font-size: 30px;
+	margin-right: 30px;
+	border-width: 2px;
+	color: #4281A4;
+	border-color: #005474;
+	font-family: 'Open Sans', sans-serif;
+}
+.facturas {
+	padding-top: 20px;
+	padding-bottom: 20px;
+	padding-right: 100px;
+	padding-left: 100px;
+	font-size: 30px;
+	border-width: 2px;
+	color: #4281A4;
+	border-color: #005474;
+	font-family: 'Open Sans', sans-serif;
+}
+.fa-cog {
+	font-size: 40px;
+	color: #4281A4;
+}
+.fa-bell {
+	font-size: 40px;
+	color: #4281A4;
+}
+.fa-comments {
+	font-size: 40px;
+	color: #4281A4;
+}
+.fa-sign-out-alt {
+	font-size: 40px;
+	color: #4281A4;
+}
+.botones {
+	overflow: auto;
+}
+.izquierda {
+	float: left;
+}
+.derecha {
+	float: right;
+}
+.icons {
+	border-width: 0px;
+	background: white;
+	text-align: center;
+}
+.noti {
+	margin-top: 3%;
+	margin-left: 80%;
+	font-family: 'Open Sans', sans-serif;
+}
+table {
+	width: 60%;
+	background-color: #4281A4;
+	float: left;
+}
+.td {
+	padding: 10px;
+	color: white;
+	text-align: center;
+	border-color: white;
+}
+.oculto {
+	display: none;
+}
+.visible {
+	display: block;
+}
+img {
+	height: 500px;
+	float: left;
+}
+.logo2 {
+	height: 150px;
+	float: left
+}
+.wrapper {
+	overflow: auto;
+}
+td {
+	color: white;
+}
+.fa-times-circle {
+	float: right;
+}

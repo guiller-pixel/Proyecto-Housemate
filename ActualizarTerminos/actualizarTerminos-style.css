@@ -1,0 +1,46 @@
+.titulo {
+	text-align: center;
+	font-size: 25px;
+	font-family: 'Open Sans', sans-serif;
+}
+.cuerpo {
+	overflow: auto;
+	box-sizing: border-box;
+}
+.izquierda {
+	float: left;
+	text-align: center;
+	width: 50%;
+}
+.derecha {
+	float: left;
+	text-align: center;
+	width: 50%;
+}
+.acepto {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+	border-radius: 20px;
+	border-width: 0px;
+	background-color: #E6B89C;
+	color: white;
+	font-family: 'Open Sans', sans-serif;
+	margin-right: 50px;
+}
+.no-acepto {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+	border-radius: 20px;
+	border-width: 0px;
+	background-color: #E6B89C;
+	color: white;
+	font-family: 'Open Sans', sans-serif;
+}
+.botones {
+	margin-top: 200px;
+	margin-left: 43%;
+}

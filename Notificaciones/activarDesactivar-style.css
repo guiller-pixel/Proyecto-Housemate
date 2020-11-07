@@ -1,0 +1,37 @@
+.botones {
+	text-align: center;
+	margin-top: 10%;
+	margin-right: 45%;
+}
+h1 {
+	text-align: center;
+	margin-top: 10%;
+}
+.desactivar {
+	margin-top: 90px;
+	border-width: 0px;
+	padding: 20px;
+	border-radius: 30px;
+	background-color: #E6B89C;
+	color: white;
+	font-size: 20px;
+}
+.activar {
+	border-width: 0px;
+	padding: 20px;
+	border-radius: 30px;
+	background-color: #E6B89C;
+	color: white;
+	font-size: 20px;
+}
+span {
+	font-size: 40px;
+	margin-left: 80%;
+	margin-top: -3%;
+	color: #E6B89C;
+}
+.bot {
+	border-width:0px;
+	background-color: white;
+	margin-left: 80%;
+}
