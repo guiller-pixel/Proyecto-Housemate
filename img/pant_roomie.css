@@ -1,0 +1,82 @@
+body{
+    background-image: url("imag/roomies_imagen.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#main-navbar ul {
+    padding: 0;
+    font-size: 20px;
+    margin: 0;
+    text-decoration: none;
+    list-style-type: none;
+    overflow: auto;
+    background-color:black;
+    -webkit-box-shadow: 0px 3px 14px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 0px 3px 14px 0px rgba(0, 0, 0, 0.75);
+    box-shadow: 0px 3px 14px 0px rgba(0, 0, 0, 0.75);
+}
+
+#main-navbar li#title {
+    float: left;
+}
+
+#main-navbar li:not(#title) {
+    float: right;
+    margin-right: 10px;
+}
+
+#main-navbar li {
+    display: inline-block;
+
+}
+
+#main-navbar a {
+    display: block;
+    padding: 30px 30px;
+    font-size: 1em;
+    text-decoration: none;
+    color: #FFF;
+}
+
+#main-navbar a:hover {
+    transition-duration: 500ms;
+    background-color: #C4042c;
+}
+
+@media only screen and (max-width: 767px){
+    #main-navbar ul{
+        background-color: #000;
+        opacity: 0.9;
+    }
+
+    #main-navbar li {
+        display: block;
+        float: none !important; 
+        margin-left: 0 !important;
+        margin-right: 0 !important;       
+    }
+
+    #main-navbar{
+        text-align: center;
+    }
+
+    #main-navbar a{
+        color: #FFF;
+    }
+
+    #main-navbar a:hover{
+        transition-duration: 100ms;
+    }
+}
+.roomie {
+   font-size: 25px;
+    text-align:center;
+}
+
+.botones{
+    height: 20%;
+    padding: 170px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
