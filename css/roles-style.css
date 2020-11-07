@@ -1,0 +1,26 @@
+.cajas{
+ text-align: center;
+	display: flex;
+ justify-content: space-evenly;
+ padding: 16px;
+}
+.roles{
+  text-align: center;
+  padding: 15%;
+	font-family: 'Open Sans', sans-serif;
+	
+}
+.logo_roles{
+  float: left;
+}
+button{
+  font-size: 20px;
+	padding: 20px;
+  color: white;
+  background-color: #4281a4;
+  float: left;
+	border-radius: 10px;
+	border-width: 0px;
+	font-family: 'Open Sans', sans-serif;
+    
+  }
