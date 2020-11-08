@@ -72,8 +72,9 @@ a{
     margin-top: 8%;
 }
 .botones{
-    overflow: auto;
+    overflow: auto
 }
+
 .vivienda{
     float: right;
     width: 25%;    
@@ -82,3 +83,7 @@ a{
     float: right;
     width: 25%;
 }
+.ending{
+    overflow: auto;
+}
+
