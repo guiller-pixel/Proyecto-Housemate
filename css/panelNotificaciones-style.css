@@ -76,7 +76,6 @@ h1 {
 table {
 	width: 60%;
 	background-color: #4281A4;
-	float: left;
 }
 .td {
 	padding: 10px;
@@ -107,3 +106,10 @@ td {
 .fa-times-circle {
 	float: right;
 }
+.x {
+	background-color:#4281A4;
+	border-width: 0px;
+	color: white;
+	float: right;
+}
+

@@ -1,6 +1,7 @@
 h1 {
 	text-align: center;
 	margin-top: 15%;
+	font-family: 'Open Sans', sans-serif;
 }
 .boton {
 	text-align: center;
@@ -13,4 +14,5 @@ h1 {
 	border-radius: 30px;
 	color: white;
 	font-size: 20px;
+	font-family: 'Open Sans', sans-serif;
 }

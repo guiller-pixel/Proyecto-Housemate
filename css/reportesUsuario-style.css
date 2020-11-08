@@ -45,7 +45,7 @@ input {
 	color: white;
 	border-width: 0px;
 }
-.rep {
+.form {
 	width: 100%;
 }
 .coment {
@@ -63,7 +63,7 @@ textarea {
 footer {
 	overflow: auto;
 	background-color: #4281a4;
-	margin-top: 18%;
+	margin-top: 17%;
 	padding: 10px;
 }
 .izquierda {

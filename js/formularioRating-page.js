@@ -17,6 +17,12 @@ form.addEventListener('submit', function(event) {
 	}
 	if(calificacion.value == null || calificacion.value == '') {
 		mensajesError.push('Ingrese la respuesta del campo 6'); 
+	}else {
+		console.log("Formulario llenado");
+		nombreDelCoordinador.value = null;
+		responsabilidad.value = null;
+		pendiente.value = null;
+		calificacion.value = null;
 	}
 	
 	error.innerHTML = mensajesError.join(', ');
