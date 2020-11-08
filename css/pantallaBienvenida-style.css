@@ -1,0 +1,62 @@
+div{
+     box-sizing: border-box;
+}
+body{
+    margin: 0%;
+}
+.bienvenida{
+    overflow: auto;
+}
+.logo{
+    float: left;
+    width: 50%;
+}
+.log{
+width: 40%;
+margin-right: 50%;
+  
+}
+.title{
+    float: left;
+    width: 50%;
+    font-family: 'Open Sans', sans-serif;
+    
+}
+.letras{
+overflow: auto;
+text-align: justify;
+}
+.queEs{
+    float: left;
+    width: 50%;
+    font-family: 'Open Sans', sans-serif;
+    padding: 1%;
+}
+.beneficios{
+    float: left;
+    width: 50%;
+    font-family: 'Open Sans', sans-serif;
+    padding: 1%;
+   
+}
+.logo{
+  text-align:center ;
+}
+.button {
+    display: inline-block;
+    padding: 1em;
+    background-color: #e6b89c;
+    text-decoration: none;
+    color:#ffff ;
+    border-radius: 0.75cm;
+    font-family: 'Open Sans', sans-serif;
+    padding-left: 50px;
+    padding-right: 50px;
+    
+}
+h1{
+    color: #005474;
+}
+p{
+    color:#4281a4
+}
