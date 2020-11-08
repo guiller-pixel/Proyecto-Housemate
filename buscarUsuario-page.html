@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>buscarUsuario-page.html</title>
+<style type="text/css">
+@import url("./css/buscarUsuario-style.css");
+@import url("./lib/navbar-style.css");
+</style>
+</head>
+
+<body>
+	<div class="container">
+			
+            <div class="topnav">
+
+              <!-- Centered link -->
+              <div class="topnav-centered">
+                <!-- CENTRODO -->
+              </div>
+
+              <!-- Left-aligned links (default) -->
+              <a href="./dashboardadmin-page.html">Home</a>
+              <!-- Right-aligned links -->
+              <div class="topnav-right">
+                <a href="#about">Cerrar Sesion</a>
+                <img id="avatarimage" src="./img/avatar.svg" > 
+              </div>
+
+            </div>
+			<div id="search-panel">
+				<label for="user-types">Tipo de usuario: </label>
+				<select name="user-types" id="user-types">
+				  <option value="user">Usuario</option>
+				  <option value="admin">Administrador</option>
+				  <option value="manager">Coordinador</option>
+
+				</select>
+				<label for="search-panel">Buscar por nombre:</label>
+				<input type="text" placeholder="Search..">
+								<label for="search-panel">Buscar por apellido:</label>
+
+				<input type="text" placeholder="Search..">
+			</div>
+			<div id="data-panel">
+				<table id="example" class="display" style="width:100%">
+					<thead>
+						<tr>
+							<th>Id</th>
+							<th>Nombre</th>
+							<th>Apellido</th>
+							<th><a> Select</a></th>
+						</tr>
+                    </thead>
+					<tbody>
+            			<tr>
+							<td><p>0031</p></td>
+							<td><p>Carlos</p></td>
+							<td><p> Morales</p></td>
+							<td><a href="#"><p>Select</p> </a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+	</div>
+</body>
+</html>

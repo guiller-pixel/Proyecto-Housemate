@@ -1,0 +1,91 @@
+@charset "utf-8";
+/* CSS Document */
+.container {
+	width: 100%;
+}
+
+.row{
+		float:left;
+		width: 100%;
+		display: flex;
+		overflow:hidden;
+   		position:relative;
+}
+
+#avatar{
+
+margin-top: 1%;
+height: 65px;
+
+}
+
+.column_blue{
+	background-color: #01B2D1;
+	color: #FFFFFF;
+	font-family: "Source Sans Pro";
+	text-align: center;
+	font-weight: bold;
+	margin-top: 0px;
+
+}
+
+div {		
+	font-family: "Source Sans Pro";
+    box-sizing: border-box;
+}
+label{
+	margin-left: 1%;
+    text-align: center;
+}
+td p {
+    text-align: center;
+}
+td a {
+    text-align: center;
+}
+#user-types{
+		font-family: "Source Sans Pro";
+	margin-right: 1%;
+	font-size: 110%;
+	margin-left: 0.5%;
+}
+
+input[type=text] {
+  padding: 6px;
+  margin: 10px;
+	
+  border: none;
+  font-size: 17px;
+}
+
+.left_third{
+	width: 25%;
+	float: left;
+	height: 100%;
+}
+
+.column_half {
+  width: 50%;
+	float: left;
+		position:relative;
+    overflow:hidden;
+}
+
+.left_title{
+	color: grey;
+	font-size: 200%;
+	margin-left: 10%;
+	margin-right: 10%;
+	font-family: 'Open Sans', sans-serif;
+	text-align: left;
+}
+
+#search-panel{
+	width: 100%;
+	background: #E0E0E0;
+	height: %10;
+	vertical-align: middle;
+	text-align: center;
+
+}
+

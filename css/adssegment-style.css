@@ -1,0 +1,179 @@
+/* CSS Document */
+.container {
+	width: 100%;
+}
+
+.row{
+		float:left;
+		width: 100%;
+		display: flex;
+		overflow:hidden;
+   		position:relative;
+}
+
+#avatar{
+
+
+height: 65px;
+
+}
+
+.column_blue{
+	background-color: #01B2D1;
+	color: #FFFFFF;
+	font-family: "Source Sans Pro";
+	text-align: center;
+	font-weight: bold;
+	margin-top: 0px;
+
+}
+
+div {
+    box-sizing: border-box;
+	font-family: "Source Sans Pro";
+}
+
+.left_third{
+	width: 25%;
+	float: left;
+	height: 100%;
+}
+
+.column_half {
+  width: 50%;
+	float: left;
+		position:relative;
+    overflow:hidden;
+}
+
+.left_title {
+	color: grey;
+	font-size: 200%;
+	margin-left: 10%;
+	margin-right: 10%;
+	font-family: 'Open Sans', sans-serif;
+	text-align: left;
+}
+
+.button {
+    display: inline-block;
+    padding: 1em;
+    text-decoration: none;
+    color: white;
+	font-family: "Source Sans Pro";
+	background: gray;
+	border-radius: 10px;
+	margin: 5%;
+	
+}
+
+.thirdcolumn { 
+	width: 100%;
+	padding: 1%;
+	text-align: center;
+	background: aliceblue;
+}
+
+label{
+		font-family: "Source Sans Pro";
+	font-size: 120%;
+}
+
+#user-avatar{
+	width: 80%;
+	margin: 10%;
+}
+
+.leftcolumn {
+	float: left;
+	width: 50%;
+	background: #E0DFFF;
+	text-align: center;
+}
+
+.rightcolumn{
+	float: right;
+	width: 50%;
+	background: #9dd1e3;
+	text-align: center;
+    align-content: center;
+}
+
+.common-table {
+	width: 80%;
+	margin: 0% 10% 0% 10%;
+	background: rgba(0,0,0,0.05);
+}
+
+#user-types{
+    margin-bottom: 5%;
+}
+
+#RCM {
+    width: 80%;
+	background: rgba(0,0,0,0.05);
+}
+
+th {
+	padding-bottom: 2%;
+	padding-top: 2%;
+}
+
+
+.selects {
+    font-family: "Source Sans Pro";
+	margin-right: 1%;
+	font-size: 110%;
+	margin-left: 0.5%;
+	width: 58%;
+}
+
+#action-panel {
+    margin-bottom: 5%
+}
+
+
+<---- TABLE OF DATAGRID ---->
+
+#segments {
+    
+}
+
+table.scroll {
+    width: 90%; /* 140px * 5 column + 16px scrollbar width */
+    margin-left: 5%;
+    margin-right: 5%;
+    border-spacing: 100px;
+    border: 2px solid black;
+}
+
+table.scroll tbody,
+table.scroll thead tr { display: block; }
+
+table.scroll tbody {
+    max-height: 90%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+table.scroll tbody td,
+table.scroll thead th {
+    width: 141px;
+    border-right: 1px solid black;
+}
+
+table.scroll thead th:last-child {
+    width: 156px; /* 140px + 16px scrollbar width */
+}
+
+thead tr th { 
+    height: 30px;
+    line-height: 30px;
+    /*text-align: left;*/
+}
+
+tbody { border-top: 2px solid black; }
+
+tbody td:last-child, thead th:last-child {
+    border-right: none !important;
+}

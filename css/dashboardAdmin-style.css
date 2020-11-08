@@ -1,0 +1,57 @@
+body{
+    background-image: url("");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.roomie {
+  font-size: 25px;
+  text-align:center;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.div-botones{
+    height: 20%;
+    padding: 170px;
+    padding-left: 80px;
+    padding-right: 80px;
+    text-align: center;
+    justify-content: space-evenly;
+}
+.bot {
+	background-color: #4281a4;
+	color: white;
+	border-radius: 10px;
+	border-width: 0px;
+	padding: 30px;
+	margin: 10px;
+	font-family: 'Open Sans', sans-serif;
+}
+.oculto {
+	display: none;
+}
+table {
+	width: 15%;
+	background-color: #4281a4;
+}
+.td {
+	padding: 10px;
+	color: white;
+	text-align: center;
+	border-color: white;
+}
+td {
+	color: white;
+}
+.x {
+	background-color:#4281A4;
+	border-width: 0px;
+	color: white;
+	float: right;
+}
+.icons {
+	background-color:#4281A4;
+	border-width: 0px;
+	color: white;
+	float: right;
+}

@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <link REL=StyleSheet href="./css/dashboardAdmin-style.css" type="text/css"> 
+				<link href="./lib/hover.css" rel="stylesheet">
+			<link href="lib/navbar-style.css" rel="stylesheet">
+			<script src="https://kit.fontawesome.com/e79cd7ced2.js" crossorigin="anonymous"></script>
+			<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+			<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    </head>
+    <body>
+			<div class="topnav">
+
+			<!-- Centered link -->
+			<div class="topnav-centered">
+			<!-- CENTRODO -->
+			</div>
+
+			<!-- Left-aligned links (default) -->
+			<a href="dashboardUsuario-page.html">Home</a>
+     		<a id="notificaciones" onclick="return muestra()" href="#">Notificaciones</a>
+			<!-- Right-aligned links -->
+			<div class="topnav-right">
+			<a href="cerrarSesion-page.html">Cerrar Sesion</a>
+	        <img id="avatarimage" src="./img/avatar.svg" >
+			</div>
+			</div>
+			<div class="noti">
+				<span id="tabla" class="oculto"><table border="1">
+					<tr>
+						<td>Notificaciones <button onclick="return ocultar()" class="x"><i class="far fa-times-circle"></i></button></td>
+					</tr>
+					<tr>
+						<td class="td">Se reporto un coordinador </td>
+					</tr>
+					<tr>
+						<td class="td">Un anuncio esta por vencer</td>
+					</tr>
+					<tr>
+						<td class="td">Se creeo correctamente una categoria de anuncios</td>
+					</tr>
+					<tr>
+						<td><a href="activarDesactivar-page.html"><button class="icons"><i class="fas fa-cog"></i></button></a></td>
+					</tr>
+				</table></span>
+			</div>
+             
+      <div class="roomie">
+      	<h1><strong>  HOUSEMATE & RENT </strong> </h1>
+        <h1><strong>Panel de administracion.</strong> </h1>
+      </div>  
+
+         <div class="div-botones">
+             
+            <a href="./metricas-page.html"><span class="hvr-grow"><button class="bot"><h2> Metricas </h2> </button></span></a>
+            <a href="./adsmetrics-page.html"><span class="hvr-grow"><button class="bot"><h2> Metricas Anuncios </h2> </button></span></a>
+            <a href="./adsControl-page.html"><span class="hvr-grow"><button class="bot"><h2> Creacion Anuncios </h2> </button></span></a>
+            <br>
+            <a href="./adsSegment-page.html"><span class="hvr-grow"><button class="bot"><h2> Segmentacion Mercado </h2> </button></span></a>
+            <a href="./buscarUsuario-page.html"><span class="hvr-grow"><button class="bot"><h2> Buscar Usuario </h2> </button></span></a>
+
+            <a href="./eliminarAdmin-page.html"><span class="hvr-grow"><button class="bot"><h2> Eliminar mi Cuenta</h2> </button></span></a>
+
+         </div>
+			<script src="js/notificaciones.js"></script>
+    </body>
+</html>

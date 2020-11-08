@@ -1,0 +1,162 @@
+@charset "utf-8";
+/* CSS Document */
+
+.container {
+	width: 100%;
+}
+
+.row{
+		float:left;
+		width: 100%;
+		display: flex;
+		overflow:hidden;
+   		position:relative;
+}
+
+#avatar{
+
+
+height: 65px;
+
+}
+
+.column_blue{
+	background-color: #01B2D1;
+	color: #FFFFFF;
+	font-family: "Source Sans Pro";
+	text-align: center;
+	font-weight: bold;
+	margin-top: 0px;
+
+}
+
+div {
+    box-sizing: border-box;
+}
+
+.left_third{
+	width: 25%;
+	float: left;
+	height: 100%;
+}
+
+.column_half {
+  width: 50%;
+	float: left;
+		position:relative;
+    overflow:hidden;
+}
+
+.danger{
+		color: #d73a49;
+	font-size: 300%;
+	font-family: 'Open Sans', sans-serif;
+	margin: 3%;
+	
+}
+
+.left_title{
+	color: grey;
+	font-size: 200%;
+	margin-left: 10%;
+	margin-right: 10%;
+	font-family: 'Open Sans', sans-serif;
+	text-align: left;
+}
+
+.text-box{
+	color: black;
+	margin-left: 10%;
+	margin-right: 10%;
+	text-align: justify;
+	background: #D0D0D0;
+	padding: 1%;
+	border-style: solid;
+	border-radius: 10px;
+	border-width: thick;
+	border-color: black;
+	font-family: "Source Sans Pro";
+	
+}
+
+.button {
+    display: inline-block;
+    padding: 1em;
+    text-decoration: none;
+    color: white;
+	font-family: "Source Sans Pro";
+	margin-top: 5%;
+	border-radius: 0.5px;
+    margin-bottom: 10%
+}
+
+label{
+		font-family: "Source Sans Pro";
+	font-size: 120%;
+}
+
+input[type=checkbox]
+{
+  /* Double-sized Checkboxes */
+  -ms-transform: scale(1.5); /* IE */
+  -moz-transform: scale(1.5); /* FF */
+  -webkit-transform: scale(1.5); /* Safari and Chrome */
+  -o-transform: scale(1.5); /* Opera */
+  transform: scale(1.5);
+  padding: 10px;
+	margin-top: 3%;
+}
+
+.center{
+	width: 100%;
+	text-align: center;
+	display: inline-block;
+}
+
+/************** Custom EfFECTS *****************/
+
+.close-vertical-red {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  background: red;
+  -webkit-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+			border-radius: 100px;
+}
+.close-vertical-red:before {
+			border-radius: 100px;
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #C0C0C0;
+  -webkit-transform: scaleY(1);
+  transform: scaleY(1);
+  -webkit-transform-origin: 50%;
+  transform-origin: 50%;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+.close-vertical-red:hover, .close-vertical-red:focus, .close-vertical-red:active {
+  color: white;
+background-color: red;
+		border-radius: 100px;
+}
+.close-vertical-red:hover:before, .close-vertical-red:focus:before, .close-vertical-red:active:before {
+  -webkit-transform: scaleY(0);
+  transform: scaleY(0);
+		border-radius: 100px;
+}
