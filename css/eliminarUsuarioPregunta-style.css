@@ -12,6 +12,8 @@ body{
     color: #005474;
     font-family: 'Open Sans', sans-serif;
 }
+
+
 .button {
     display: inline-block;
     padding: 1em;
@@ -20,13 +22,12 @@ body{
     color:#ffff ;
     border-radius: 0.75cm;
     font-family: 'Open Sans', sans-serif;
-    padding-left: 40px;
-    padding-right: 40px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-left: 27%;
     margin-top: 10%;
-    margin-left: 22%;
 }
-img{
-    width:30%;
-    margin-left: 37%;
+.borrar{
+    width:50%;
+    margin-left: 20%;
 }
-

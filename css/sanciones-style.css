@@ -5,32 +5,40 @@ div{
 body{
     margin: 2%;
 }
-.title{
+h1{
     text-align: center;
     color: #ffff;
     font-family: 'Open Sans', sans-serif;
     font-size: 350%;
     background-color: #4281a4;
 }
-.wrapper8{
+.wrapper7{
     overflow: auto;
 }
 .logo{
     float: left;
-    width: 50%;
+    width: 30%;
 }
-.ZyC{
+.fecha{
     float: left;
-    width: 50%;
-    text-align: center;
-    font-size: 80%;
-    margin-top: 2%;
+    width: 70%;
 }
-img{
-    width: 50%
+.log{
+    width: 90%
+}
+.fecha{
+    text-align: right;
+    margin-top: 4%;
 }
 table{
 width: 100%;
+}
+p{
+    font-family: 'Open Sans', sans-serif;
+}
+.date{
+    width:  25%;
+    text-align: center;
 }
 th,td{
     font-family: 'Open Sans', sans-serif;
@@ -42,10 +50,14 @@ input{
     font-family: 'Open Sans', sans-serif;
     width: 100%;
 }
-
-
-.button{
-    margin-left: 85%;
+select{
+    font-family: 'Open Sans', sans-serif;
+    width: 100%;
+}
+option{
+    font-family: 'Open Sans', sans-serif;
+}
+.button {
     display: inline-block;
     padding:1em;
     background-color: #005474;
@@ -53,9 +65,6 @@ input{
     color:#ffff ;
     border-radius: 0.75cm;
     font-family: 'Open Sans', sans-serif;
-    margin-top: 1%;
-}
-h1{
-color: #005474;
-font-family: 'Open Sans', sans-serif;   
+    margin-left:88%;
+    margin-top: 3%;
 }

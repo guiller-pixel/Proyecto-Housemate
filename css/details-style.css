@@ -49,7 +49,12 @@ p{
     float: left;
     width: 50%;
 }
-img{
+.apartment{
+    width: 75%;
+    margin-left: 20%;
+    margin-bottom: 2%;
+}
+.build{
     width: 75%;
     margin-left: 20%;
     margin-bottom: 2%;

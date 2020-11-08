@@ -19,7 +19,7 @@ body{
     float: left;
     width: 50%
 }
-img{
+.LOGO{
     width: 55%;
     display: flex;
 }
