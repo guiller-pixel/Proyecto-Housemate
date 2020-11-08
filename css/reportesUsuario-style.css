@@ -2,6 +2,7 @@
 	overflow: auto;
 	background-color: #4281a4;
 	padding: 5px;
+	margin-top: 10px;
 }
 .izquierda {
 	float: left;

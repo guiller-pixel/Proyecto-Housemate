@@ -1,9 +1,10 @@
 .titulo {
 	text-align: center;
-	background-color: #fe938c;
+	background-color: #4281a4;
 	padding: 5px;
 	color: white;
 	font-family: 'Open Sans', sans-serif;
+	margin-top: 10px;
 }
 .formulario {
 	margin-top: 3%;
@@ -11,7 +12,7 @@
 }
 table {
 	text-align: center;
-	background-color: #fe938c;
+	background-color: #4281a4;
 	color: white;
 	border-width: 0px;
 	font-family: 'Open Sans', sans-serif;
@@ -25,7 +26,7 @@ td {
 .form {
 	width: 100%;
 	border-width: 0px;
-	background-color: #fe938c;
+	background-color: #4281a4;
 	color: white;
 	font-family: 'Open Sans', sans-serif;
 }
@@ -51,7 +52,7 @@ td {
 	margin-top: 10%;
 }
 select {
-	background-color: #fe938c;
+	background-color: #4281a4;
 	width: 100%;
 	border-width: 0px;
 	color: white;
