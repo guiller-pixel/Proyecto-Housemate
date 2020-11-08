@@ -12,7 +12,6 @@ body{
 }
 .wrapper1{
     overflow: auto;
-     height: 30%;
 }
 
 .logo{
@@ -20,7 +19,7 @@ body{
     width: 50%
 }
 .LOGO{
-    width: 55%;
+    width: 50%;
     display: flex;
 }
 .login{
@@ -58,7 +57,8 @@ h1{
     color: #4281a4;
     text-align: justify;
     margin-left: 2%;
-    font-size: 100%
+    font-size: 100%;
+    padding: 1%
 }
 .ilustracion{
     float: left;
@@ -92,4 +92,3 @@ td{
 }
 .title2{
     text-align: center;
-}

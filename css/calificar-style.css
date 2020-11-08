@@ -36,5 +36,16 @@
     padding-left: 40px;
     padding-right: 40px;
     margin-top: 10%;
-    margin-left: 80%;
+}
+.botones{
+    overflow: auto;
+    margin-left: 25%
+}
+.buton_calificar_app{
+    float: left;
+    width: 50%;
+}
+.pantallaB{
+    float: left;
+    width: 50%;
 }
