@@ -56,3 +56,10 @@ select {
 	border-width: 0px;
 	color: white;
 }
+.salir {
+	float: right;
+	background-color: #fe938c;
+	color: white;
+	border-width: 0px;
+	font-size: 30px;
+}

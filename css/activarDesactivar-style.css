@@ -6,6 +6,7 @@
 h1 {
 	text-align: center;
 	margin-top: 10%;
+	font-family: 'Open Sans', sans-serif;
 }
 .desactivar {
 	margin-top: 90px;
@@ -15,6 +16,7 @@ h1 {
 	background-color: #E6B89C;
 	color: white;
 	font-size: 20px;
+	font-family: 'Open Sans', sans-serif;
 }
 .activar {
 	border-width: 0px;
@@ -23,6 +25,7 @@ h1 {
 	background-color: #E6B89C;
 	color: white;
 	font-size: 20px;
+	font-family: 'Open Sans', sans-serif;
 }
 span {
 	font-size: 40px;

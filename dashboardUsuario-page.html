@@ -2,48 +2,64 @@
     <head>
         <link REL=StyleSheet href="css/dashboardUsuario-style.css" type="text/css"> 
 				<link href="lib/hover.css" rel="stylesheet">
-        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+			<link href="lib/navbar-style.css" rel="stylesheet">
+			<script src="https://kit.fontawesome.com/e79cd7ced2.js" crossorigin="anonymous"></script>
+			<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+			<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
     </head>
     <body>
-        <main>
-            <header>
-                <nav id="main-navbar">
-                    <ul>
-											<li>
-												<a href="">Abandonar vivienda</a>
-											</li>
-											<li>
-													<a href="">Ajustes</a>
-											</li>
-												<li>
-                            <a href="">Perfil</a>
-                        </li>
-                    
-                        <li>
-                            <a href="">Chat</a>
-                        </li>
-                        <li>
-                            <a href="">Notificaciones</a>
-                        </li>
-                        <li>
-                            <a href="">Reglas de la vivienda</a>
-                        </li>
-                    </ul>
-                </nav>
-					</header>
-			</main>
+			<div class="topnav">
+
+			<!-- Centered link -->
+			<div class="topnav-centered">
+			<!-- CENTRODO -->
+			</div>
+
+			<!-- Left-aligned links (default) -->
+			<a href="dashboardUsuario-page.html">Home</a>
+			<a href="#contact">Metricas</a>
+			<a id="notificaciones" onclick="return muestra()" href="#">Notificaciones</a>
+			<a href="reportesUsuario-page.html">Reportes</a>
+			<!-- Right-aligned links -->
+			<div class="topnav-right">
+			<a href="cerrarSesion-page.html">Cerrar Sesion</a>
+	    <img id="avatarimage" src="./img/avatar.svg" >
+			</div>
+			</div>
+			<div class="noti">
+				<span id="tabla" class="oculto"><table border="1">
+					<tr>
+						<td>Notificaciones <button onclick="return ocultar()" class="x"><i class="far fa-times-circle"></i></button></td>
+					</tr>
+					<tr>
+						<td class="td">El usuario 2 completó una tarea con exito </td>
+					</tr>
+					<tr>
+						<td class="td">El usuario 3 tiene tareas pendientes</td>
+					</tr>
+					<tr>
+						<td class="td">El coordinador realizó una modificación en la lista de compras</td>
+					</tr>
+					<tr>
+						<td class="td">El usuario 1 canceló una factura</td>
+					</tr>
+					<tr>
+						<td><a href="activarDesactivar-page.html"><button class="icons"><i class="fas fa-cog"></i></button></a></td>
+					</tr>
+				</table></span>
+			</div>
              
-                <div class="roomie">
-                    <h1><strong>  HOUSEMATE & RENT </strong> </h1>
-                    <h1><strong>ROOMIE</strong> </h1>
-                </div>  
+      <div class="roomie">
+      	<h1><strong>  HOUSEMATE & RENT </strong> </h1>
+        <h1><strong>ROOMIE</strong> </h1>
+      </div>  
 
          <div class="botones">
 					 <span class="hvr-grow"><button class="bot"><h1>Estado de tareas</h1> </button></span>
           <span class="hvr-grow"><button class="bot"><h1>Listas de compras</h1> </button></span>
-          <span class="hvr-grow"><button class="bot"><h1>Resumen general</h1> </button></span>
           <span class="hvr-grow"><button class="bot"><h1>Estado de facturas</h1> </button></span>
-          <span class="hvr-grow"><button class="bot"><h1>Formulario calificación</h1> </button></span>
+          <a href="formularioRating-page.html"><span class="hvr-grow"><button class="bot"><h1>Formulario calificación</h1> </button></span></a>
          </div>
+			<script src="js/notificaciones.js"></script>
     </body>
 </html>
