@@ -1,0 +1,52 @@
+<html>
+<head>
+    <link href="./lib/navbar-style.css" rel="stylesheet" media="all">
+    <link href="lib/hover.css" rel="stylesheet" media="all">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet"type="text/css"href="css/modifyCoo-style.css">
+    <script src="./js/modifyCoo.js"></script>
+    </head>
+    <body>
+      <div class="topnav">
+
+	  <!-- Centered link -->
+	  <div class="topnav-centered">
+		<!-- CENTRODO -->
+	  </div>
+
+	  <!-- Left-aligned links (default) -->
+	  <a href="dashboardAdmin-page.html">Home</a>
+	  <!-- Right-aligned links -->
+	  <div class="topnav-right">
+		<a href="./cerrarSesion-page.html">Cerrar Sesion</a>
+		<img id="avatarimage" src="./img/avatar.svg" > 
+	  </div>
+
+	</div> 
+    <h1 class="title1">Modificar usuario</h1>
+    <img class="modify" src="img/avatar.svg">
+        <p><a href ="http//link.com">Cambiar foto de perfil</a></p>
+        <div class="wrapper4">
+              <div class="texto">
+                <p class="name">Nombre de usuario:</p>
+                <p class="number">Número de teléfono: </p>
+                <p class="house">Código de vivienda: </p>
+            </div>
+             <div class = "cuadros">
+            <textarea class="sec4-input" name="Modificar nombre de usuario" placeholder="Modificar nombre de usuario" required rows="1" cols="50"></textarea>
+            <textarea class="sec4-input" name="Modificar Número de teléfono" placeholder="Modificar Número de teléfono" required rows="1" cols="50" onkeypress="return blockSpecialChar(event)"onkeyup="this.value=Numeros(this.value)"></textarea>
+            <textarea class="sec4-input" name="Modificar Código de vivienda" placeholder="Modificar Código de vivienda" required rows="1" cols="50"></textarea>
+                 <div class="ending">
+                 <div class="botones">
+                     <div class="vivienda">
+                 <a href="delete-page.html" class="button hvr-grow">Eliminar vivienda</a>
+                    </div>
+                     <div class="usuario">
+                     <a href="deleteUser-page.html" class="button hvr-grow">Eliminar usuario</a>
+                     </div>
+                </div>
+             </div>
+        </div>
+        </div>
+    </body>
+</html>
