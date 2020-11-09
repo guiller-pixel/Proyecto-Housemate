@@ -1,6 +1,0 @@
-<input
-    action="action"
-    onclick="window.history.go(-1); return false;"
-    type="submit"
-    value="Cancel"
-/>

@@ -1,6 +1,7 @@
 <!doctype html>
 <html>
 <head>
+<link href="./lib/navbar-style.css" rel="stylesheet" media="all">
 <meta charset="utf-8">
 <title>verUsuario-page.html</title>
 <style type="text/css">
@@ -9,7 +10,23 @@
     @import url("./lib/hover.css");
 </style>
 </head>	
-<body> 
+<body>
+   <div class="topnav">
+
+	  <!-- Centered link -->
+	  <div class="topnav-centered">
+		<!-- CENTRODO -->
+	  </div>
+
+	  <!-- Left-aligned links (default) -->
+	  <a href="#news">Home</a>
+	  <!-- Right-aligned links -->
+	  <div class="topnav-right">
+		<a href="./cerrarSesion-page.html">Cerrar Sesion</a>
+		<img id="avatarimage" src="./img/avatar.svg" > 
+	  </div>
+
+	</div>
 	<div class="row">
         <div class="leftcolumn">
             <img src="./img/avatar.svg" id="user-avatar">
@@ -21,7 +38,7 @@
             <table>
                 <tr>
                     <th>Id: </th>
-					<td><input type="text" class="generated-input" readonly></td>
+					<td><input type="text" class="generated-input"></td>
 				</tr>
 				<tr>
 					<th>Nombre: </th>
