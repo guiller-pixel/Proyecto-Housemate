@@ -4,19 +4,21 @@
 <meta charset="utf-8">
 <title>ADS SEGMENTATION CONTROL</title>
 <style type="text/css">
-@import url("./css/adssegment-style.css");
-@import url("./lib/navbar-style.css");
+    @import url("./css/adssegment-style.css");
+    @import url("./lib/navbar-style.css");
+    @import url("./lib/hover.css");
 </style>
 	    <script src="https://kit.fontawesome.com/382f2fa85d.js" crossorigin="anonymous"></script>
 </head>
     <body>
+        
       <div class="topnav">
           <!-- Centered link -->
           <div class="topnav-centered">
             <!-- CENTRODO -->
           </div>
           <!-- Left-aligned links (default) -->
-          <a href="./dashboardadmin-page.html">Home</a>
+          <a href="./dashboardadmin-page.html">Home</a>í
           <!-- Right-aligned links -->
           <div class="topnav-right">
               <a href="./cerrarSesion-page.html">Cerrar Sesion</a>
@@ -28,32 +30,29 @@
 		  <div class="leftcolumn">
               <h3>Segmentos existentes</h3>
               <table  class="scroll" rules="all" >
- <thead>
-        <tr>
-            <th>Codigo </th>
-            <th>Nombre</th>
-            <th>Descripcion</th>
-            <th>Selector</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>001</td>
-            <td>Segmento de coordinadores</td>
-            <td>Uso para publicidad de botas</td>
-            <td><a href="#"> Select </a></td>
-        </tr>
-        <tr>
-            <td>001</td>
-            <td>Segmento de coordinadores</td>
-            <td>Uso para publicidad de botas</td>
-            <td><a href="#"> Select </a></td>
-        </tr>
-        
-        </tbody>
-        </table>
-
-
+                <thead>
+                    <tr>
+                        <th>Codigo </th>
+                        <th>Nombre</th>
+                        <th>Descripcion</th>
+                        <th>Selector</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Segmento de coordinadores</td>
+                        <td>Uso para publicidad de botas</td>
+                        <td><a href="#"> Select </a></td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Segmento de usuarios</td>
+                        <td>Uso para publicidad de videojuegos.</td>
+                        <td><a href="#"> Select </a></td>
+                    </tr>
+                </tbody>
+             </table>
         </div>
         
 		<div class="rightcolumn">
@@ -61,7 +60,7 @@
 			<table id="RCM" class="common-table">
                 <tr>
 					<th>Codigo de grupo: </th>
-					<td><input type="text" class="generated-input" readonly></td>
+					<td><input type="text" class="generated-input" value="003" readonly></td>
 				</tr>
 				<tr>
 					<th>Nombre del Grupo: </th>
@@ -90,7 +89,7 @@
                     </td>
 				</tr>
 				<tr>
-					<th>Grupo de segmento: </th>
+					<th>Descripcion: </th>
 					<td><input type="text" class="generated-input" readonly></td>
 				</tr>
 				<tr>
@@ -117,9 +116,9 @@
 			<h1> Panel de acciones</h1>
 			<table id="action-panel" class="common-table">
 				<tr>
-					<td><a href="#" class="button">Crear Segmento</a></td>
-					<td><a href="#" class="button">Modificar Segmento</a></td>
-					<td><a href="#" class="button  hvr-fade-red">Eliminar segmento</a></td>
+					<td><a href="#" class="button hvr-grow">Crear Segmento</a></td>
+					<td><a href="#" class="button hvr-grow">Modificar Segmento</a></td>
+					<td><a href="#" class="button hvr-grow ">Eliminar segmento</a></td>
 				</tr>
 			</table>
 		</div>
