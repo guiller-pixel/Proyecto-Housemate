@@ -1,0 +1,98 @@
+div{
+    box-sizing: border-box;
+  }
+  body{
+    font-family: oswald;
+    font-size: 16px;
+  }
+  /*------- Primera parte-------*/
+  #container{
+    background-color:#9cafb7;
+    width: 1200px;
+    height: 1200px;
+    text-align: center;
+    margin: auto;
+    padding: auto;
+  }
+  .Formulario-1{
+    background-color: #4281A4;
+    width: 1200px;
+    height: 50px;
+    margin:auto;
+    padding:auto;
+    margin-bottom: 20px;
+  }
+  form{
+    margin-bottom:60px;
+    margin-top: 60px;
+    text-align: center;
+  }
+  
+  /*------- final-----------*/
+  
+  /*------- Tabla de Productos-------*/
+  #tabla-productos{
+    width: 1100px;
+    height: 780px;
+    margin: auto;
+    margin-top: 40px;
+    padding: auto;
+    border-bottom: 2px solid #4281A4;
+    border-top: 2px solid #4281A4;
+  
+  }
+  #tblproductos{
+    border:3px solid #4281A4;
+    text-align:center;
+    margin: auto;
+    padding: auto;
+  }
+  #tblproductos, thead{
+    background:#e6b89c;
+    width: 900px;
+    height: 300px;
+  }
+  #tblproductos th, #tblproductos td{
+    width:900px;
+    height:100px;
+  }
+  #tblproductos tr{
+    font-size: 20px;
+    font-family: oswald;
+  }
+  /*------- final-----------*/
+  /*-------- Buscar producto-----*/
+  #buscar-producto{
+    background-color: cadetblue;
+    width:1100px;
+    height: 100px;
+    margin: auto;
+    padding: auto;
+  
+  }
+  /*------- final-----------*/
+  /*-------- Cantidad Mayor-----*/
+  #mayor-cantidad{
+    background-color:white;
+    width:1100px;
+    height: 100px;
+    margin: auto;
+    padding: auto;
+  }
+  /*------- final-----------*/
+  /*-------- Footer-----*/
+  #footer, h2{
+    background-color:white;
+    width:1200px;
+    height: 65px;
+    margin: auto;
+    padding: auto;
+    margin-top: 15px;
+    font-size: 12px;
+    font-family: oswald;
+  }
+  .w3-buttonw3-xlargew3-circlew3-teal{
+    width: 25px;
+    height: 25px;
+  
+  }

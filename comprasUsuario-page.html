@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/comprasUsuario-style.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <title>Módulo Compras Usuario</title>
+  </head>
+  <body>
+    <div id="container">
+      <div class="Formulario-1">
+        <form>
+          <label for="">Nombre del producto</label>
+          <input type="text" id="txtNombre">
+    
+          <label for=""> cantidad del producto</label>
+          <input type="number" id="txtcantidad" min="0" max="120">
+    
+          <label for="rbtabarrote">abarrote</label>
+          <input type="radio" name="rbtcategoría" value="abarrote" id="rbtabarrote">
+    
+          <label for="rbtverdura">verdura</label>
+          <input type="radio" name="rbtverdura" value="verdura" id="rbtverdura">
+    
+          <input type="button" value="Registrar" id="btnRegistrar">
+      </div>
+      <div id="tabla-productos">
+        <table id="tblproductos">
+          <thead>
+            <!-- table row -->
+            <tr style="color:#005474;">
+                <th>producto</th>
+                <th>cantidad </th>
+                <th>categoría</th>
+            </tr>
+          </thead>
+          <tbody>
+
+          </tbody>
+        </table>
+
+      </div>
+      <div id="buscar-producto">
+        <hr>
+           <h3>Buscar producto</h3>
+           <label for="">Ingrese el nombre del producto que desea encontrar</label>
+           <input type="text" id="txtNombreBusqueda">
+
+           <input type="button" id="btnBuscarProductoPorNombre" value="Buscar producto">
+           <output id="txtMensajeEncontrado"></output>
+        <hr>
+      </div>
+      <div id="mayor-cantidad">
+        <h3>producto con mayor cantidad</h3>
+        <output id="txtProductoMayor"></output>
+      </div>
+      <div id="footer">
+        <button class="w3-button w3-xlarge w3-circle w3-teal">+</button>
+         <h2 style="color:lightseagreen;">Agregar a Listra Principal</h2>
+
+      </div>
+       <script src="js/logicaNegocios.js"></script>
+       <script src="js/logicaInterfaz.js"></script>
+
+    </div>
+
+
+    </form>
+  
+  </body>
+</html>

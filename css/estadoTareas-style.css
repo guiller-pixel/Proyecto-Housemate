@@ -1,0 +1,296 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 16px;
+    color: #333;
+}
+div{
+    box-sizing: border-box;
+}
+/*------------- First Part--------*/
+#wrapper {
+    background-color:#fe938c;
+    widows: 100%;;
+    height:100%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    
+}
+img {
+	vertical-align: middle;
+	border-style: none;
+	height: 40px;
+	padding-top: 2.5px;
+	padding-bottom: 2.5px;
+	margin-right: 10px;
+}
+nav {
+		box-sizing: border-box;
+}
+
+/* Add a black background color to the top navigation */
+.topnav {
+  position: relative;
+  background-color:#4281a4;
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Centered section inside the top navigation */
+.topnav-centered a {
+  float: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Right-aligned section inside the top navigation */
+.topnav-right {
+  float: right;
+}
+
+/* Responsive navigation menu - display links on top of each other instead of next to each other (for mobile devices) */
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav-right {
+    float: none;
+    display: block;
+  }
+  .topnav-centered a {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+.Clearfix{
+    clear: both;
+}
+/*---------- Final----------*/
+/*--------- Second Parte------*/
+#primero{
+    background-color:#fe938c;
+    width: 100%;
+    height: 60px;
+    margin: auto;
+    padding:auto;
+}
+/*------------ Final--------------*/
+
+
+
+/*-------- Table con Columna Fija---------*/
+.table-estado{
+    border-top: solid 1px #fe938c;
+    border-spacing: 0;
+
+}
+.table-estado thead th{
+background-color: #333;
+color: white;
+}
+.table-estado th,
+.table-estado td {
+    border-right: 1px solid #333;
+    min-width: 300px;
+    padding: 8px;
+    text-align: left;
+    
+}
+.table-estado th:last-child,
+.table-estado td:last-child{
+    border-right: 0;
+
+}
+.table-estado td{
+    border-bottom: 1px solid #333;
+}
+.table-estado tbody tr{
+    background-color:white;
+
+}
+.table-estado tbody tr:nth-child(2n){
+    background-color:#f2f2f2;
+}
+
+.table-container{
+    width: 1350px;
+    height: 300px;
+    overflow-x: scroll;
+    border-left: solid 1px #ccc;
+    border-right: solid 1px #ccc;;
+}
+.table-estado .sticky{
+    position: sticky;
+    left:0px;
+}
+.table-estado tbody tr .sticky{
+    background-color:white;
+
+}
+.table-estado tbody tr:nth-child(2n) .sticky{
+    background-color:#f2f2f2;
+}
+
+.table-estado .sticky-2{
+    position: sticky;
+    left:260px;
+}
+.table-estado tbody tr .sticky-2{
+    background-color:white;
+
+}
+.table-estado tbody tr:nth-child(2n) .sticky-2{
+    background-color:#f2f2f2;
+}
+
+.table-estado .sticky-3{
+    position: sticky;
+    left:510px;
+}
+.table-estado tbody tr .sticky-3{
+    background-color:white;
+
+}
+.table-estado tbody tr:nth-child(4n) .sticky-3{
+    background-color:#f2f2f2;
+}
+.table-estado .sticky-4{
+    position: sticky;
+    left:760px;
+}
+.table-estado tbody tr .sticky-4{
+    background-color:white;
+
+}
+.table-estado tbody tr:nth-child(6n) .sticky-4{
+    background-color:#f2f2f2;
+}
+.table-estado .sticky-5{
+    position: sticky;
+    left:1010px;
+}
+.table-estado tbody tr .sticky-5{
+    background-color:white;
+
+}
+.table-estado tbody tr:nth-child(6n) .sticky-5{
+    background-color:#f2f2f2;
+}
+
+/*------------ Final-----------*/
+
+
+
+
+
+ /*----------- Segundo----------*/
+ #segundo{
+    background-color: white;
+    width: 100%;
+    height: 300px;
+
+}
+.w3-container{
+    background-image: url(../img/Logo-app.jpg);
+    background-repeat: no-repeat;
+    color: white;
+    position:relative;
+    width: 45%;
+    height: 250px;
+    float:left;
+    margin:25px;
+    padding: 20px 0 px 20px 0px;
+}
+.w3-container p{
+    color:black;
+    text-align: left;
+    font-size: 20px;
+}
+
+
+.w3-container .w3-red{
+    
+    float: right;
+    width: 45%;
+    height: 250px;
+    float:right;
+    text-align: left;
+}
+aside{
+    float: right;
+    width: calc(20%-20px);
+    min-height: 120px;
+    background-color:#005474;
+    padding: 10px;
+ }
+ .boton{
+
+    background-color: #456789;
+    color:white;
+    border:none;
+    padding: 16px;
+    font-size: 18px;
+}
+.desplegable{
+    text-align: center;
+}
+.links a{
+    text-decoration:none;
+    color:black;
+    display: block;
+    padding: 15px;
+    text-align: center;
+
+}
+.links{
+    background-color: #f9f9f9;
+    width:49%;
+    display:none;
+}
+.links a:hover{
+    background-color: #4281a4;
+}
+.desplegable:hover .links{
+    display: block;
+    
+}
+ /*----------- Footer---------*/
+ footer{
+    background-color:#005474;
+    color:white;
+    text-align: center;
+    height: 50px;
+    line-height: 40px;
+    font-size: 25px;
+}
+/*------------ Final----------*/
+
+
+
+
+
+

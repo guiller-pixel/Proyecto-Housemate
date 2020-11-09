@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/validacionTareas-style.css">
+    <script src="https://kit.fontawesome.com/dbdaba6dda.js" crossorigin="anonymous"></script>
+    <title>Visto de Tareas</title>
+</head>
+<body>
+    <div id="container-principal">
+        <div class="nav">
+            <!-- Top navigation -->
+           <div class="topnav">
+     
+             <!-- Centered link -->
+              <div class="topnav-centered">
+              <!-- CENTRODO -->
+              </div>
+      
+             <!-- Left-aligned links (default) -->
+              <a href="#news">Home</a>
+              <a href="#contact">Panel Tareas</a>
+            <!-- Right-aligned links -->
+              <div class="topnav-right">
+               <img id="avatarimage" src="img/logo-house(5).png" > 
+             </div>
+      
+          </div>
+    
+        </div>
+        <table class="tabla-principal">
+            <thead> 
+                <tr>
+                    <th>Coordinador</th>
+                    <th>Código Usuario</th>
+                    <th>Ubicación Vivienda</th>
+                    <th>Cantidad de tareas</th>
+                    <th>% Realizado</th>
+                    <th>Fecha Actual</th>
+                    <th>Check Finalizada</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="">Marcos Rojas</td>
+                    <td data-label=""> 0007</td>
+                    <td data-label=""> san pedro</td>
+                    <td data-label="">3</td>
+                    <td data-label="">100%</td>
+                    <td data-label="">2020/10/28</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Benjamin Esquivel</td>
+                    <td data-label=""> 0008</td>
+                    <td data-label=""> Curridabat</td>
+                    <td data-label="">6</td>
+                    <td data-label="">50%</td>
+                    <td data-label="">2020/10/28</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Marcos Rojas</td>
+                    <td data-label=""> 0006</td>
+                    <td data-label="">san pedro</td>
+                    <td data-label="">4</td>
+                    <td data-label="">50%</td>
+                    <td data-label="">2020/10/28</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Benjamin Esquivel</td>
+                    <td data-label=""> 0003</td>
+                    <td data-label=""> Curridabat</td>
+                    <td data-label="">6</td>
+                    <td data-label="">75%</td>
+                    <td data-label="">2020/10/29</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Marcos Rojas</td>
+                    <td data-label=""> 0006</td>
+                    <td data-label="">san pedro</td>
+                    <td data-label="">4</td>
+                    <td data-label="">50%</td>
+                    <td data-label="">2020/10/28</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Marcos Rojas</td>
+                    <td data-label=""> 0001</td>
+                    <td data-label="">san pedro</td>
+                    <td data-label="">2</td>
+                    <td data-label="">100%</td>
+                    <td data-label="">2020/10/29</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Benjamin Esquivel</td>
+                    <td data-label=""> 0006</td>
+                    <td data-label="">Curridabat</td>
+                    <td data-label="">7</td>
+                    <td data-label="">100%</td>
+                    <td data-label="">2020/10/30</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Benjamin Esquivel</td>
+                    <td data-label=""> 0002</td>
+                    <td data-label="">Curridabat</td>
+                    <td data-label="">7</td>
+                    <td data-label="">50%</td>
+                    <td data-label="">2020/10/30</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Benjamin Esquivel</td>
+                    <td data-label=""> 0006</td>
+                    <td data-label="">Curridabat</td>
+                    <td data-label="">4</td>
+                    <td data-label="">75%</td>
+                    <td data-label="">2020/10/30</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+                <tr>
+                    <td data-label="">Marcos Rojas</td>
+                    <td data-label=""> 0001</td>
+                    <td data-label="">san pedro</td>
+                    <td data-label="">2</td>
+                    <td data-label="">100%</td>
+                    <td data-label="">2020/10/29</td>
+                    <td class="tabla-checkbox"><input type="checkbox" name="" id=""></td>
+                </tr>
+        
+            </tbody>
+        
+        </table>
+        <div id="footer">
+            <div class="list-items">
+        
+                <select name="n-entries" id="n-entries" class="n-entries">
+                    <option value="15">5</option>
+                    <option value="10" selected>10</option>
+                    <option value="15">15</option>
+        
+                </select>
+                <div class="pages">
+                    <ul>
+                        <li><span class="active">1</span></li>
+                        <li><button>2</button></li>
+                        <li><button>3</button></li>
+                        <li><button>4</button></li>
+                        <li><button>...</button></li>
+                        <li><button>9</button></li>
+                        <li><button>10</button></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="boton">
+                <div id="send">
+                    <button class="button button2">Imprimir Registro</button>
+                    <button class="button button2">Enviar</button>
+                 </div>
+        
+
+            </div>
+    
+        </div>
+
+    </div>
+</body>
+</html>

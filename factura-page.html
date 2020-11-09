@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/factura-style.css">
+    <title>Generar Factura</title>
+</head>
+<body>
+    <div class="nav">
+		<!-- Top navigation -->
+       <div class="topnav">
+ 
+         <!-- Centered link -->
+		  <div class="topnav-centered">
+		  <!-- CENTRODO -->
+		  </div>
+  
+		 <!-- Left-aligned links (default) -->
+          <a href="#news">Panel-facturacion</a>
+		  <a href="#contact">Recibos Generados</a>
+		<!-- Right-aligned links -->
+		  <div class="topnav-right">
+		   <img id="avatarimage" src="./img/logo-house (1).png" > 
+		 </div>
+  
+	  </div>
+
+	</div>
+    <div id="container-principal">
+        <h1 style="color:aliceblue;">HOUSEMATE & RENT</h1>
+        <br/> Nombre:<br/><input type="text" id="nombre_cliente" placeholder="Ingrese nombre del Cliente".><br/><br/>
+        Id:<br/><input type="text" id="id_cliente" placeholder="Ingrese id del cliente."><br/><br/>
+        Telefono:<br/><input type="text" id="telefono_c" placeholder="Ingrese Telefono del cliente."><br/><br/>
+        Direccion<br/><input type="text" id="direccion_c" placeholder="Ingrese direccion del cliente."><br/><br/>
+        <br/><br/><input onclick="factura()" type="submit" value="Enviar"> 
+    </div>
+    <div class="slider"> 
+        <ul>
+            <li><img src="img/img1.jpg" alt=""></li>
+            <li><img src="img/img2.jpg" alt=""></li>
+            <li><img src="img/img3.jpg" alt=""></li>
+            <li><img src="img/img4.jpg" alt=""></li>
+        </ul>
+
+    </div>
+
+
+
+
+    <script src="js/factura.js"> </script>
+    
+</body>
+</html>

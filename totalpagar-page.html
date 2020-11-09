@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/totalpagar-style.css">
+    <link rel="subtotal" href="js/total.js">
+    <title>Total a pagar</title>
+</head>
+<body>
+
+    <div class="container-principal">
+        <div clas="nav">
+            <div class="topnav">
+
+                <!-- Centered link -->
+                <div class="topnav-centered">
+                  <!-- CENTRODO -->
+                </div>
+          
+                <!-- Left-aligned links (default) -->
+                <a href="#news">Home</a>
+                <a href="#contact">Factura Enviada</a>
+                <!-- Right-aligned links -->
+                <div class="topnav-right">
+                  <a href="#about">Cerrar Sesion</a>
+                  <img id="avatarimage" src="img/logo-house(3).png" > 
+                </div>
+          
+              </div>
+
+        </div>
+
+        <div class="total-pagar">
+            <table>
+                <tr>
+                <td >Code:</td>
+                <td><input type="text" name="code" /></td>
+                </tr>
+                
+                <tr>
+                <td>Name:</td>
+                <td ><input type="text" name="itemName" /></td>
+                </tr>
+                
+                <tr>
+                <td> Cost:</td>
+                <td><input type="text" name="cost" /></td>
+                </tr>
+                
+                <tr>
+                <td>Quantity:</td>
+                <td><input type="text" name="quantity" /></td>
+                </tr>  
+            </table>
+              <div id="AddItemButton">
+              <td ><input type="submit" name="Submit" value="Add Item"></td>
+             </div>
+              <p><label> <br>
+             <textarea name = "textarea"
+             rows = "12" cols = "180"></textarea>
+            </label></p>
+
+            <form>
+                <table>
+                
+                <tr>
+                <td>Subtotal:</td>
+                <td><input type="text" name="subtotal" /></td>
+                </tr>
+                
+                <tr>
+                <td>Sales Tax:</td>
+                <td><input type="text" name="tax" /></td>
+                </tr>
+                
+                <tr>
+                <td>Total:</td>
+                <td><input type="text" name="total" /></td>
+                </tr>
+                
+                </table>
+            </form>
+                <form>
+                    <input type = "button" value = "Add Item" onclick="textarea"/> <input type = "text" id = "cost" size ="20" />
+                </form>
+                <br>
+                <input id="t1" onkeyup="val()" type="number">
+                <input id="t2" onkeyup="val()" type="number">
+                <h1 id="total"></h1>
+
+        </div>
+        <footer class="footer-total">
+
+        </footer>
+
+    </div>
+    
+</body>
+</html>

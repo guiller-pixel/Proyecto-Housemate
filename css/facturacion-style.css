@@ -1,0 +1,303 @@
+div{
+    margin: 0;
+}
+body{
+    box-sizing: border-box;
+}
+#wrapper {
+    background-color:#9cafb7;
+    width:100%;
+    height:1000px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    
+}
+img {
+	vertical-align: middle;
+	border-style: none;
+	height: 40px;
+	padding-top: 2.5px;
+	padding-bottom: 2.5px;
+	margin-right: 10px;
+}
+nav {
+		box-sizing: border-box;
+}
+
+/* Add a black background color to the top navigation */
+.topnav {
+  position: relative;
+  background-color: #e6b89c;
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #005474;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* Change the color of links on hover */
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Centered section inside the top navigation */
+.topnav-centered a {
+  float: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Right-aligned section inside the top navigation */
+.topnav-right {
+  float: right;
+}
+
+/* Responsive navigation menu - display links on top of each other instead of next to each other (for mobile devices) */
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav-right {
+    float: none;
+    display: block;
+  }
+  .topnav-centered a {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+
+
+/*----------- Primera parte---------*/
+#Módulo{
+    background-color: #9cafb7;
+    width: 100%;
+    height: 570px;
+}
+#formulario{
+    background-color: #ead2ac;
+    width: 45%;
+    height: 450px;
+    float: left;
+    text-align: center;
+}
+form{
+    background-color: white;
+    border-radius: 1px;
+    color: #999;
+    padding: 22px;
+    font-size: 14px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serifddddd;
+}
+input{
+    border: 0;
+}
+.btnbnt1{
+    color:blue;
+}
+
+.formula{
+    border: solid 1px blue;
+    padding: 10px;
+}
+#panel{
+
+    background-color: #ead2ac;
+    width: 40%;
+    height: 350px;
+    float: right;
+    margin-right: 130px;
+}
+.wrapper-1{
+    background-color: white;
+    width: 60%;
+    height: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    font-size: 18px;
+    color:#4281a4;
+    text-align: center;
+}
+button{
+    width: 170px;
+    height: 30px;
+    background: none;
+    color:#ccc;
+    border: 1px solid #4281a4;
+    font-size: 18px;
+    border-radius: 4px;
+    transition: .6s;
+    overflow: hidden;
+    text-align: center;
+    margin: 10px;
+}
+button:focus{
+    outline: none;
+}
+button:before{
+    content:'';
+    display: inline-block;
+    position: absolute;
+    background: rgb(255, 255, 255,.5);
+    width: 60px;
+    height: 100%;
+    left: 0;
+    top:0;
+    opacity: .5s;
+    filter:blur(30px);
+    transform: translateX(-1) skewX(-15deg);
+}
+button:after{
+    content: '';
+    display: block;
+    position: absolute;
+    background: rgb(255, 255, 255,.2);
+    width: 30px;
+    height: 100%;
+    left: 30px;
+    top: 0;
+    opacity: 0;
+    filter: blur(30px);
+    transform: translate(-100px) scaleX(-15deg);
+}
+button:hover{
+    background: #4281a4;
+    cursor: pointer;   
+}
+button:hover::before{
+    transform: translateX(300px) skewX(-15deg);
+    opacity: .6;
+    transition: .7s;
+}
+button:hover::after{
+    transform: translateX(300px) skewX(-15deg);
+    opacity: 1;
+    transition: .7s;
+}
+
+#publicidad{
+
+    background-color:#005474;
+    width: 55%;
+    height: 166px;
+    float: right;
+    margin-bottom: 50px;
+}
+.banner{
+    width: 55%;
+    height: 170px;
+    border: 3px solid #999;
+    margin: auto;
+    background-size: 100% 100%;
+    animation: banner 10s infinite;
+}
+@keyframes banner{
+    0%,30% {
+        background-image:url(../img/mano.png);
+    }
+    35%,65%{
+        background-image: url(../img/dolar.jpg);
+    }
+    70%,100%{
+        background-image: url(../img/cv.jpg);
+    }
+
+}
+
+/*--------- final----------*/
+
+
+
+
+/*---------Table segunda parte--------*/
+#table-container{
+    background-color: #9cafb7;
+    width: 48%;
+    height: 300px;
+    text-align: center;
+    margin: 200px;
+    margin-top: 250px;
+    
+}
+.table-estado{
+    border-top: solid 1px #005474;
+    border-spacing: 0;
+
+}
+.table-estado thead th{
+    background-color:#4281a4;
+    color: white;
+}
+.table-estado th,
+.table-estado td {
+    min-width: 70px;
+    padding: 3px;
+    
+}
+.table-estado th:last-child,
+.table-estado td:last-child{
+    border-right: 0;
+
+}
+
+
+/*-------- final--------*/
+
+
+
+
+/*---------Footer parte--------*/
+#footer{
+    background-color:white;
+    width: 100%;
+    height: 200px;
+    border: 1px solid #4281a4;
+}
+.forma-pago{
+    background-color:#4281a4;
+    width: 35%;
+    height: 100px;
+    text-align: center;
+    font-size: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: inline-block;
+}
+#formatos{
+    background-color:white;
+    width: 22%;
+    height: 60px;
+    text-align: center;
+    font-size: 16px;
+    display: inline-block;
+    padding-right: 60px;
+    margin: 20px;
+    margin-top: 30px;
+
+}
+.Salir{
+    background-color:white;
+    width: 22%;
+    height: 60px;
+    text-align: center;
+    font-size: 16px;
+    display: inline-block;
+    padding-left: 30px;
+    margin: 60px;
+    margin-top: 30px;
+
+}
+
+
+/*-------- final--------*/

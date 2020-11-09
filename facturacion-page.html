@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/hover.css" madia="all">
+    <link rel="stylesheet" href="css/facturacion-style.css">
+    <script src="https://kit.fontawesome.com/dbdaba6dda.js" crossorigin="anonymous"></script>
+    <title>Módulo de Facturación</title>
+</head>
+<body>
+<div id="wrapper">
+    <div class="nav">
+		<!-- Top navigation -->
+       <div class="topnav">
+ 
+         <!-- Centered link -->
+		  <div class="topnav-centered">
+		  <!-- CENTRODO -->
+		  </div>
+  
+		 <!-- Left-aligned links (default) -->
+          <a href="#news">Home</a>
+		  <a href="#contact">Panel Principal</a>
+		<!-- Right-aligned links -->
+		  <div class="topnav-right">
+		   <img id="logo-house" src="../img/logo-house(5).png" > 
+		 </div>
+  
+	  </div>
+
+	</div>
+    
+    <div id="Módulo">
+        <div id="formulario">
+            <h1>Formulario</h1>
+            <form>
+                <labe> Id User</labe><br>
+                <input type="number" class="formula" placeholder=""><br>
+                <labe> Contraseña</labe><br>
+                <input type="password" class="formula" placeholder=""><br>
+                <label>Dirección</label> <br>
+                <input type="text" class="formula" placeholder=""><br>
+                <labe> Teléfono</labe><br>
+                <input type="number" class="formula" placeholder=""><br>
+                <labe> Fecha</labe><br>
+                <input type="date" class="formula" placeholder=""><br>
+                <labe> Factura</labe><br>
+                <input type="number" class="formula" placeholder="">
+                <br>
+                <button type="button">Submit</button>
+            </form>
+        </div>
+        <div id="panel"> 
+            <div class="wrapper-1">
+                <h1>Panel de Control</h1>
+                <div class="btn">
+                    <button type="button">Anular</button>
+                    <button type="button">Modificar</button>
+                    <button type="button">Consultar</button>
+                    <button type="button">Enlazar</button>
+                </div>
+            </div>
+        </div>
+        <div id="publicidad">
+            <div class="banner"></div>
+        
+        </div>
+        <br>
+        <br>
+        <div id="table-container">
+            <table class="table-estado">
+               <thead>
+                   <tr>
+                       <th>Cantidad</th>
+                       <th>Descripción</th>
+                       <th>Valor Unitario</th>
+                       <th>Valor Total</th>
+                       <th>Porcentaje a Pagar</th>
+                   </tr>
+               </thead>
+               <tbody>
+                   <tr>
+                       <td><input type="text" id="cantidad"></td>
+                       <td><input type="text" id="descripción"></td>
+                       <td><input type="text" id="precio"></td>
+                       <td><input type="text" id="Valor"></td> 
+                       <td><input type="text" id="Porcentaje"></td> 
+                   </tr>
+                   <tr>
+                       <td><input type="text" id="cantidad"></td>
+                       <td><input type="text" id="descripción"></td>
+                       <td><input type="text" id="precio"></td>
+                       <td><input type="text" id="Valor"></td> 
+                       <td><input type="text" id="Porcentaje"></td>
+                   </tr>
+                   <tr>
+                       <td><input type="text" id="cantidad"></td>
+                       <td><input type="text" id="descripción"></td>
+                       <td><input type="text" id="precio"></td>
+                       <td><input type="text" id="Valor"></td> 
+                       <td><input type="text" id="Porcentaje"></td>
+                   </tr>
+                   <tr>
+                       <td><input type="text" id="cantidad"></td>
+                       <td><input type="text" id="descripción"></td>
+                       <td><input type="text" id="precio"></td>
+                       <td><input type="text" id="Valor"></td> 
+                       <td><input type="text" id="Porcentaje"></td>
+                   </tr>
+                   <tr>
+                       <td ondragover="6"></td>
+                       <td ondragover="6"></td>
+                       <td>Iva %13</td>
+                       <td><input type="text" id="Subtotal %13"></td> 
+                   </tr>
+                   <tr>
+                       <td ondragover="6"></td>
+                       <td ondragover="6"></td>
+                       <td>Descuento</td>
+                       <td><input type="text" id="Descuento"></td> 
+                   </tr>
+                   <tr>
+                       <td ondragover="6"></td>
+                       <td ondragover="6"></td>
+                       <td>Subtotal</td>
+                       <td><input type="text" id="Subtotal"></td> 
+                   </tr>
+                   <tr>
+                       <td ondragover="6"></td>
+                       <td ondragover="6"></td>
+                       <td>Valor Total</td>
+                       <td><input type="text" id="Valor-Total"></td> 
+                   </tr>                   
+                
+               </tbody>
+            </table>
+           </div> 
+           <footer id="footer">
+            <div class=" forma-pago">
+               <h2 style="color: white;">Formas de Pago</h2>
+              <form>
+                <input type="radio" id="pago" name="gender" value="Cash">
+                <label for="Cash"> Cash / Efectivo</label><br>
+                <input type="radio" id="pago" name="gender" value="Crédito">
+                <label for="Crédito"> Tarjeta Crédito</label><br>
+                <input type="radio" id="pago" name="gender" value="Débito">
+                <label for="other">Tarjeta  Débito</label>
+              </form> 
+            </div>
+             <div id="formatos">
+               <div class="btn">
+                 <button type="button">Imprimir</button>
+               </div>
+            </div>
+            <div class="Salir">
+              <div class="btn">
+                 <button type="button">Enviar</button>
+              </div>
+            </div>
+         </footer>
+
+</div>
+
+    
+</body>
+</html>
