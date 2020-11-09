@@ -7,6 +7,8 @@
     @import url("./css/registroUsuario-style.css");
     @import url("./lib/navbar-style.css");
     @import url("./lib/hover.css");
+        @import url("lib/popup.css");
+
 </style>
 </head>	
 <body>
@@ -29,7 +31,7 @@
 	<div class="row">
         <div class="leftcolumn">
             <img src="./img/images-upload.svg" id="user-avatar">
-            <a href="#" class="button hvr-fade-green">Cargar banner</a>
+            <input type="file" class="button hvr-fade-green">
         </div>
 
         <div class="rightcolumn">
@@ -41,22 +43,22 @@
 				</tr>
 				<tr>
 					<th>Grupo de segmentacion: </th>
-					<td><input type="text" class="generated-input"></td>
+					<td><input type="text" class="generated-input" id="segmentationGroup"></td>
 				</tr>
 				<tr>
 					<th>Tiempo de vista: </th>
 					<td>
-                        <input type="number"  class="generated-input" id="exposure-time" name="exposure-time" min="1" max="3600">
+                        <input type="number"  class="generated-input" id="exposure-time" name="exposure-time" min="1" max="3600" id="timeExposure">
                     </td>
 				</tr>
 				<tr>
 					<th>Url: </th>
-					<td><input type="text" class="generated-input"></td>
+					<td><input type="text" class="generated-input" id="urlText"></td>
 				</tr>
 				<tr>
 					<th>Posicionamiento: </th>
 					<td>
-                        <select multiple name="display-pos" id="display-pos" >
+                        <select multiple name="display-pos" id="display-pos" id="sectionSelection">
 					  <option value="center">Centro</option>
 					  <option value="right-up">Derecha arriba.</option>
 					  <option value="left">Izquierda</option>
@@ -64,8 +66,11 @@
                     </td>
 				</tr>
 			</table>
-			
-                        <a href="#" class="button hvr-fade-green">Enviar Formulario</a>
+                        <div class="popup">
+                            <span class="popuptext" id="myPopup">A Simple Popup!</span>
+                            <a href="#" class="button hvr-fade-green" onclick="checkErrors()">Enviar Formulario </a>
+                        </div>
+            
 
 		</div>
 	</div>
@@ -74,5 +79,7 @@
 <br><br><br><br>
         
 	</div>
+    
+           <script src="./js/adsControl.js"></script>
 </body>
 </html>
