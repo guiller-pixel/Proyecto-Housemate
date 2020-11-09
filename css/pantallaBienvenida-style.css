@@ -4,17 +4,24 @@ div{
 body{
     margin: 0%;
 }
-.bienvenida{
+.wrapper1{
     overflow: auto;
 }
+
 .logo{
     float: left;
-    width: 50%;
+    width: 50%
 }
-.log{
-width: 40%;
-margin-right: 50%;
-  
+.LOGO{
+    width: 50%;
+    display: flex;
+}
+.login{
+    float: left;
+    width: 50%;
+    text-align: right;
+    padding: 3%;
+    
 }
 .title{
     float: left;
