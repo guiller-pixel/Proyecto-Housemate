@@ -1,5 +1,6 @@
 /* Popup container - can be anything you want */
 .popup {
+    margin-top: 5%;
   position: relative;
   display: inline-block;
   cursor: pointer;

@@ -31,7 +31,7 @@
 	<div class="row">
         <div class="leftcolumn">
             <img src="./img/images-upload.svg" id="user-avatar">
-            <a href="#" class="button hvr-fade-green">Cargar banner</a>
+            <input type="file" class="button hvr-fade-green">
         </div>
 
         <div class="rightcolumn">
@@ -66,11 +66,10 @@
                     </td>
 				</tr>
 			</table>
-                        <div class="popup" onclick="checkErrors()">
-                                                    <a href="#" class="button hvr-fade-green" onclick="checkErrors()">Enviar Formulario </a>
-
-  <span class="popuptext" id="myPopup">A Simple Popup!</span>
-</div>
+                        <div class="popup">
+                            <span class="popuptext" id="myPopup">A Simple Popup!</span>
+                            <a href="#" class="button hvr-fade-green" onclick="checkErrors()">Enviar Formulario </a>
+                        </div>
             
 
 		</div>
