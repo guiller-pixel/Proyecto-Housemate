@@ -2,7 +2,7 @@ div{
     box-sizing: border-box;
   }
   body{
-    font-family: oswald;
+    font-family:open sans-serif;
     font-size: 16px;
   }
   /*------- Primera parte-------*/
@@ -58,7 +58,7 @@ div{
   }
   #tblproductos tr{
     font-size: 20px;
-    font-family: oswald;
+    font-family: open sans-serif;
   }
   /*------- final-----------*/
   /*-------- Buscar producto-----*/
@@ -89,7 +89,7 @@ div{
     padding: auto;
     margin-top: 15px;
     font-size: 12px;
-    font-family: oswald;
+    font-family: sans-serif;
   }
   .w3-buttonw3-xlargew3-circlew3-teal{
     width: 25px;
